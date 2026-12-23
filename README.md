@@ -11,9 +11,3 @@
 
 - **languages:** Python · C · Rust · JavaScript · Java
 - **tools:** Git · Docker · Linux
-
----
-
-## activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ObJecTIve33&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%">
