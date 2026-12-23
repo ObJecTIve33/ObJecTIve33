@@ -1,8 +1,3 @@
-<p align="center">
-  <img src="banner.svg" alt="Yuki Linux, founder, 17" width="100%">
-</p>
-
-## about
 
 17-year-old developer and founder of **Yuki Linux**, an independent Linux Distro
 
