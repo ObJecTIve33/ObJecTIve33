@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Yuki Linux" width="100%">
+  <img src="banner.jpg" alt="Yuki Linux" width="60%">
 </p>
 
 
