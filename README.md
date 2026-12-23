@@ -11,7 +11,6 @@
 
 - **languages:** Python · C · Rust · JavaScript · Java
 - **tools:** Git · Docker · Linux
-- **building:** Yuki Linux · init · config language
 
 ---
 
