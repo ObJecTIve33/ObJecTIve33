@@ -4,7 +4,7 @@
 
 ## about
 
-17-year-old developer and founder of **Yuki Linux**, an independent Linux distro. I’m working on its own init and a Nix-like config language written in Rust. Next up: a Wayland desktop with niri and Hyprland.
+17-year-old developer and founder of **Yuki Linux**, an independent Linux Distro
 
 ---
 
